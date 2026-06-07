@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sponsor Dashboard
+
+A hackathon sponsor dashboard built with Next.js. Track secured funding, search sponsors by name, and filter by tier.
+
+## Tech Stack
+
+| Tool | Version |
+|------|---------|
+| Next.js | 16.2.7 |
+| React | 19.2.4 |
+| TypeScript | 5.x |
+| Tailwind CSS | 4.x |
+| GSAP | 3.15 |
+
+## Features
+
+| Feature | Description |
+|---------|-------------|
+| Budget tracker | Shows total funds for currently visible sponsors |
+| Name search | Case-insensitive filter as you type |
+| Tier filter | All, Platinum, Gold, Silver |
+| Combined filters | Search and tier filters work together |
+| Loading state | Skeleton cards while data loads |
+| Empty states | Messages when no matches or no tier results |
+| Responsive layout | Usable on mobile and desktop |
 
 ## Getting Started
 
-First, run the development server:
+| Command | Purpose |
+|---------|---------|
+| `npm install` | Install dependencies |
+| `npm run dev` | Start dev server at http://localhost:3000 |
+| `npm run build` | Production build |
+| `npm run start` | Run production server |
+| `npm run lint` | Run ESLint |
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Structure
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Path | Purpose |
+|------|---------|
+| `app/page.tsx` | Main page layout |
+| `app/layout.tsx` | Root layout and fonts |
+| `app/globals.css` | Global styles and Tailwind config import |
+| `tailwind.config.ts` | Color palette and theme tokens |
+| `data/sponsors.json` | Source sponsor data |
+| `public/sponsors.json` | Served copy for client fetch |
+| `types/sponsor.ts` | TypeScript types |
+| `lib/format.ts` | INR currency formatting |
+| `components/Header.tsx` | Page header |
+| `components/StatCard.tsx` | Budget tracker card |
+| `components/FilterBar.tsx` | Search input and tier buttons |
+| `components/SponsorGrid.tsx` | Card grid, skeletons, empty states |
+| `components/SponsorCard.tsx` | Individual sponsor card |
+| `components/SponsorDashboard.tsx` | State, filtering, data loading |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Sponsor Data
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Each entry in `data/sponsors.json` follows this shape:
 
-## Learn More
+| Field | Type | Description |
+|-------|------|-------------|
+| `id` | string | Unique identifier |
+| `name` | string | Sponsor name |
+| `industry` | string | Business category |
+| `tier` | string | `platinum`, `gold`, `silver`, or `in-kind` |
+| `amount` | number | Funding amount in INR |
 
-To learn more about Next.js, take a look at the following resources:
+## Tier Filters
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Button | Shows |
+|--------|-------|
+| All | Every sponsor |
+| Platinum | Platinum tier only |
+| Gold | Gold tier only |
+| Silver | Silver tier only |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+In-kind sponsors appear only when All is selected.
 
-## Deploy on Vercel
+## Theming
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Colors and typography are defined in `tailwind.config.ts`. Update tokens there to change the look across the app. Components use utility classes such as `bg-surface`, `text-accent`, and `border-border` rather than hard-coded values.

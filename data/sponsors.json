@@ -1,0 +1,93 @@
+[
+  {
+    "id": "sp-001",
+    "name": "Infosys Foundation",
+    "industry": "Technology",
+    "tier": "platinum",
+    "amount": 2500000
+  },
+  {
+    "id": "sp-002",
+    "name": "Tata Consultancy Services",
+    "industry": "IT Services",
+    "tier": "platinum",
+    "amount": 2000000
+  },
+  {
+    "id": "sp-003",
+    "name": "Razorpay",
+    "industry": "Fintech",
+    "tier": "gold",
+    "amount": 750000
+  },
+  {
+    "id": "sp-004",
+    "name": "Freshworks",
+    "industry": "SaaS",
+    "tier": "gold",
+    "amount": 600000
+  },
+  {
+    "id": "sp-005",
+    "name": "Zoho Corporation",
+    "industry": "Enterprise Software",
+    "tier": "gold",
+    "amount": 500000
+  },
+  {
+    "id": "sp-006",
+    "name": "CRED",
+    "industry": "Fintech",
+    "tier": "silver",
+    "amount": 250000
+  },
+  {
+    "id": "sp-007",
+    "name": "Postman",
+    "industry": "Developer Tools",
+    "tier": "silver",
+    "amount": 200000
+  },
+  {
+    "id": "sp-008",
+    "name": "Hasura",
+    "industry": "Developer Tools",
+    "tier": "silver",
+    "amount": 150000
+  },
+  {
+    "id": "sp-009",
+    "name": "Swiggy",
+    "industry": "Food Delivery",
+    "tier": "silver",
+    "amount": 125000
+  },
+  {
+    "id": "sp-010",
+    "name": "GitHub Education",
+    "industry": "Developer Platform",
+    "tier": "in-kind",
+    "amount": 180000
+  },
+  {
+    "id": "sp-011",
+    "name": "Figma for Education",
+    "industry": "Design Tools",
+    "tier": "in-kind",
+    "amount": 120000
+  },
+  {
+    "id": "sp-012",
+    "name": "AWS Activate",
+    "industry": "Cloud Infrastructure",
+    "tier": "in-kind",
+    "amount": 350000
+  },
+  {
+    "id": "sp-013",
+    "name": "Notion",
+    "industry": "Productivity",
+    "tier": "in-kind",
+    "amount": 80000
+  }
+]

@@ -2,6 +2,10 @@
 
 A hackathon sponsor dashboard built with Next.js. Track secured funding, search sponsors by name, and filter by tier.
 
+## Live Demo
+
+Visit the live application at [https://sponsers-page.vercel.app](https://sponsers-page.vercel.app)
+
 ## Tech Stack
 
 | Tool | Version |
@@ -23,6 +27,7 @@ A hackathon sponsor dashboard built with Next.js. Track secured funding, search 
 | Loading state | Skeleton cards while data loads |
 | Empty states | Messages when no matches or no tier results |
 | Responsive layout | Usable on mobile and desktop |
+| GSAP animations | Smooth entrance animations for sponsor cards |
 
 ## Getting Started
 
